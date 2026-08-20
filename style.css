@@ -1,0 +1,39 @@
+body {
+    font-family: Arial;
+    background-color: #f2f2f2;
+    text-align: center;
+}
+
+h2 {
+    margin-top: 50px;
+}
+
+input {
+    padding: 10px;
+    margin: 5px;
+    width: 250px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.login {
+    background-color: white;
+    width: 350px;
+    margin: 80px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+#messages {
+    background-color: white;
+    width: 500px;
+    height: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid #ccc;
+    overflow-y: auto;
+    text-align: left;
+}

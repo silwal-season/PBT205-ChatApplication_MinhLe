@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ConnectSphere Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>ConnectSphere</h2>
+    <h3>Login</h3>
+
+    <input type="text" id="username" placeholder="Username">
+
+    <br><br>
+
+    <input type="password" id="password" placeholder="Password">
+
+    <br><br>
+
+    <button onclick="login()">Login</button>
+
+    <script>
+        function login() {
+            let username = document.getElementById("username").value;
+
+            if (username == "") {
+                alert("Please enter username");
+            } else {
+                localStorage.setItem("username", username);
+                window.location.href = "chat.html";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

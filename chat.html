@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>ConnectSphere Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>ConnectSphere Chat</h2>
+
+    <p id="currentUser"></p>
+
+    <div id="messages"></div>
+
+    <br>
+
+    <input type="text" id="message" placeholder="Type a message">
+
+    <button onclick="sendMessage()">Send</button>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="chat.js"></script>
+
+</body>
+
+</html>
